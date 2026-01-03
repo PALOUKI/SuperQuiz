@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SuperQuiz</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <!-- Text vaiables for welcome fragment -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="say_welcome">Wellcome to SuperQuiz</string>
+    <string name="ask_name">What\'s your name ?</string>
+    <string name="name_placeholder">Please type your name</string>
+    <string name="let_play">Let\'s play</string>
+
+    <!-- Text vaiables for welcome fragment -->
+
+</resources>
